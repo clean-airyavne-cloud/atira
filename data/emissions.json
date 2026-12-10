@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-10T23:13:29.608715+02:00",
+  "lastUpdated": "2026-12-11T01:18:39.417180+02:00",
   "startDate": "2026-11-22T09:00:00+02:00",
   "permitNumber": "2211",
   "siteId": "360767",
-  "sourceStatus": "live",
+  "sourceStatus": "partial_or_cached",
   "flowRatesNm3h": {
     "CH6": 102100.0,
     "CH7": 102100.0
