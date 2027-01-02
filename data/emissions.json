@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T22:46:49.157887+02:00",
+  "lastUpdated": "2027-01-02T03:54:36.943162+02:00",
   "startDate": "2026-11-22T09:00:00+02:00",
   "permitNumber": "2211",
   "siteId": "360767",
@@ -10,26 +10,26 @@
   },
   "stations": {
     "CH6": {
-      "NOx_kg": 2644.86,
-      "CO_kg": 1543.15,
-      "avg_NOx_mg_nm3": 32.26,
-      "avg_CO_mg_nm3": 18.75,
-      "samplesCount": 806,
+      "NOx_kg": 2658.84,
+      "CO_kg": 1551.56,
+      "avg_NOx_mg_nm3": 32.23,
+      "avg_CO_mg_nm3": 18.74,
+      "samplesCount": 811,
       "shutdownHours": 0
     },
     "CH7": {
-      "NOx_kg": 3156.79,
-      "CO_kg": 1851.17,
-      "avg_NOx_mg_nm3": 38.75,
-      "avg_CO_mg_nm3": 22.52,
-      "samplesCount": 806,
+      "NOx_kg": 3168.85,
+      "CO_kg": 1857.45,
+      "avg_NOx_mg_nm3": 38.65,
+      "avg_CO_mg_nm3": 22.46,
+      "samplesCount": 811,
       "shutdownHours": 0
     }
   },
   "totals": {
-    "NOx_kg": 5801.65,
-    "CO_kg": 3394.32,
-    "NOx_tons": 5.802,
-    "CO_tons": 3.394
+    "NOx_kg": 5827.69,
+    "CO_kg": 3409.01,
+    "NOx_tons": 5.828,
+    "CO_tons": 3.409
   }
 }
